@@ -1,1 +1,2 @@
 # confidence
+One person in my family who inspires me with their confidence is my elder sister. She always faces challenges with a calm mind and a positive attitude. Whether it is speaking in public or making important decisions, she never hesitates and trusts her abilities. I admire the way she prepares herself, stays focused, and believes in the outcome. From her, I want to imbibe the habit of thinking positively, preparing well before any task, and not letting fear control my actions. I believe these qualities will help me become more confident in my own life.
